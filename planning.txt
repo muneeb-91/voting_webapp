@@ -1,0 +1,44 @@
+Voting Application:
+WHAT??
+A web app where people can vote the given set of candidates.
+
+Models?
+Routes?
+
+Funtionalities:
+
+1. user signup / sign in.
+2. user should see the list of candidate.
+3. user can vote only once, and after it user cannot alter it.
+4. a route that will be showing the real time votes of all the candidates.
+5. user should have a unique identity through government id card number.
+6. admin will be managing the table of candidates information and he will not be able to vote at all.
+7. user can change their password.
+8. user can only login through government id card number and password.
+
+---------------------------------------------------------------------------------------------------
+
+Routes:
+
+User Authentication:
+/signup: POST -create a new user
+/login: POST - login to an existing account
+
+Voting:
+/candidates: GET - Get the list of candidates
+/vote/:candidateId: POST - vote for a specific candidate
+
+Vote Counts:
+/vote/counts: GET -Get the list of the candidates sorted by thier vote counts
+
+User Profile:
+/profile: GET - Get the user's profile information
+
+Admin Candidate Management:
+/candidates: POST - Create new candidates
+/candidates/:candidateId: PUT - Update an existing candidate
+/candidates/:candidateId: DELETE - Delete a candidate from the list
+
+
+Admin: Muneeb 
+Token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY4NmE1ODlhZWY3ZWZjNjk1ZDAyYjllYSIsImlhdCI6MTc1MTc5OTk2MiwiZXhwIjoxNzUxODI5OTYyfQ.NBerz39JPlHvmEHrrfJIDAP-KdY2Zr4q3BTqh_ruA3g
